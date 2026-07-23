@@ -1,5 +1,9 @@
-## Hi there 👋
+## Hi, I'm Rachel Dayts 👋
+🎓 Junior at Macaulay Honors at Hunter College, studying Computer Science and Mathematics  
+🔭 Passionate and interested in Software Engineering, Artificial Intelligence, and Financial Engineering  
 
+## 📫 How to Reach Me:  
+LinkedIn: https://www.linkedin.com/in/rachel-dayts
 <!--
 **racheldayts/racheldayts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
