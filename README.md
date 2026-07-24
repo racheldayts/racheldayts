@@ -12,7 +12,7 @@ I enjoy building software that combines strong engineering with analytical probl
 
 
 ## 📫 How to Reach Me:  
-[LinkedIn](https://www.linkedin.com/in/rachel-dayts)  
+LinkedIn: linkedin.com/in/rachel-dayts   
 Email: racheldayts@gmail.com
 <!--
 **racheldayts/racheldayts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
