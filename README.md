@@ -3,7 +3,7 @@
 🔭 Passionate and interested in Software Engineering, Artificial Intelligence, and Financial Engineering  
 
 ## 😄 About Me
-I enjoy building software that combines strong engineering with analytical problem-solving, from full-stack applications and backend systems to applied machine learning projects. My experience includes working with Python, C++, Java, JavaScript, TypeScript, React, FastAPI, PyTorch, SQL, Git, Docker, Redis, and Neo4j. I am currently a Full Stack Software Engineer Intern at ThunderGraph and an AI fellow at Break Through Tech.  
+I enjoy building software that combines strong engineering with analytical problem-solving, from full-stack applications and backend systems to applied machine learning projects. My experience includes working with Python, C++, Java, JavaScript, TypeScript, React, FastAPI, PyTorch, SQL, Git, Docker, Redis, and Neo4j. I am currently an AI fellow at Break Through Tech working on a company sponsored project with American Express.  
 
 ## 🛠 Tech Stack:
 -Languages: C++, Python, Java, JavaScript, HTML/CSS, SQL, TypeScript, RISC-V Assembly  
